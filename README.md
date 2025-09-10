@@ -1,10 +1,8 @@
 # MODA - Lüks Moda Kataloğu
 
-![MODA Logo](https://via.placeholder.com/200x80/E91E63/FFFFFF?text=MODA)
-
 ## 📖 Proje Hakkında
 
-MODA, modern ve şık tasarımıyla lüks moda deneyimi sunan bir e-ticaret platformudur. Next.js 15 ve TypeScript kullanılarak geliştirilmiş, responsive tasarım ve kullanıcı dostu arayüzü ile öne çıkan bir web uygulamasıdır.
+MODA, modern ve şık tasarımıyla lüks moda deneyimi sunan bir e-ticaret platformudur. Next.js 15 ve TypeScript kullanılarak geliştirilmiş, responsive tasarım ve kullanıcı dostu arayüzü ile öne çıkan bir web uygulamasıdır.Görseller en altta bulunmaktadır.
 
 ### ✨ Özellikler
 
@@ -189,13 +187,12 @@ Sorularınız için:
 - 🐛 Issues: GitHub Issues sayfasını kullanın
 - 💬 Discussions: GitHub Discussions
 
-## 🙏 Teşekkürler
+<img width="1367" height="1806" alt="screencapture-localhost-3000-hakkimizda-2025-09-10-16_31_36" src="https://github.com/user-attachments/assets/6281b4b5-d9ab-46f1-ab7b-3c451df2e78f" />
+<img width="1367" height="1514" alt="screencapture-localhost-3000-iletisim-2025-09-10-16_31_56" src="https://github.com/user-attachments/assets/cf7af01d-99a8-40e0-8cd4-4aaadae222ab" />
+<img width="1367" height="1068" alt="screencapture-localhost-3000-admin-2025-09-10-16_32_19" src="https://github.com/user-attachments/assets/bcd3c272-aa84-4ac6-af3a-6b59a2e5ee1d" />
+<img width="1367" height="2670" alt="screencapture-localhost-3000-2025-09-10-16_29_57" src="https://github.com/user-attachments/assets/29b7d6ad-18ee-4f26-9b06-47fbdc783e49" />
+<img width="1367" height="1677" alt="screencapture-localhost-3000-koleksiyon-2025-09-10-16_30_29" src="https://github.com/user-attachments/assets/f7385648-3f32-47da-9b19-46e372160149" />
+<img width="1367" height="2350" alt="screencapture-localhost-3000-hakkimizda-2025-09-10-16_30_52" src="https://github.com/user-attachments/assets/bb49b060-0500-4918-a228-3cbbe9ccfaf3" />
+<img width="1367" height="1433" alt="screencapture-localhost-3000-hakkimizda-2025-09-10-16_31_10" src="https://github.com/user-attachments/assets/5c860ca8-f066-4498-826c-c95e4266719e" />
+<img width="1367" height="1611" alt="screencapture-localhost-3000-hakkimizda-2025-09-10-16_31_22" src="https://github.com/user-attachments/assets/484cb0c6-07af-4587-84a4-78ee47b20d13" />
 
-- [Next.js](https://nextjs.org) - React framework
-- [Tailwind CSS](https://tailwindcss.com) - CSS framework
-- [Unsplash](https://unsplash.com) - Ücretsiz fotoğraflar
-- [Heroicons](https://heroicons.com) - SVG iconlar
-
----
-
-**MODA** ile lüks moda deneyimini yaşayın! ✨
